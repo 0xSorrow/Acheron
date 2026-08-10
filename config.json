@@ -1,0 +1,15 @@
+{
+  "network": {
+    "listener_host": "0.0.0.0",
+    "agent_target_host": "127.0.0.1",
+    "port": 4444
+  },
+  "security": {
+    "session_token_id": 994821,
+    "encryption_key_byte": 165
+  },
+  "build": {
+    "output_directory": "./build",
+    "compiler_flags": "-lws2_32 -s -O3 -mwindows"
+  }
+}
