@@ -6,10 +6,8 @@ A professional, low-overhead post-exploitation and adversarial simulation framew
 
 ## 📊 Project Metadata & Tooling
 
-![C++](https://shields.io)
-![Python](https://shields.io)
-![Windows](https://shields.io)
-![License](https://shields.io)
+`Language: C++17` | `Language: Python 3.10+` | `Platform: Windows NT` | `License: MIT`
+
 
 ---
 
