@@ -125,8 +125,3 @@ Once the agent executes on the testing device, it contacts the network, matches 
 * **`info`** — Instructs the remote thread runner to capture machine identification variables and host information.
 * **`exec <system_command>`** — Instructs the target machine to launch an anonymous Win32 sub-process channel to execute the specified shell parameters.
 * **`exit`** — Triggers programmatic session termination, clearing open sockets and dropping runtime memory allocations safely.
-
----
-
-## ⚖️ Ethical Use & Disclaimer
-Acheron is developed exclusively for legitimate security research, formal professional security assessments, educational tracking analysis, and authorized red-teaming engagements. Testing targets must be fully owned or explicitly governed by signed, written authorization prior to tool execution. Unauthorized use across public infrastructure is strictly prohibited.
