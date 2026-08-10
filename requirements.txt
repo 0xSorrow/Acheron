@@ -1,0 +1,3 @@
+# Operational Dependencies for Acheron Server Management Panel
+# Core relies purely on native standard socket/struct processing.
+# Add third-party tracking, encryption modules, or color utilities here if updated.
